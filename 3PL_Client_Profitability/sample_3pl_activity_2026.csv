@@ -1,0 +1,145 @@
+month,client,category,orders,units,pallets,returns,kitted_orders,carrier_cost,ship_markup
+2026-01,Brightwell Beauty,Beauty / DTC,3869,6747,124,166,193,25682.82,0.1
+2026-02,Brightwell Beauty,Beauty / DTC,3503,6330,118,139,175,24360.99,0.1
+2026-03,Brightwell Beauty,Beauty / DTC,4000,7368,120,174,200,29338.57,0.1
+2026-04,Brightwell Beauty,Beauty / DTC,3604,6559,114,154,180,25896.98,0.1
+2026-05,Brightwell Beauty,Beauty / DTC,3757,6624,127,148,187,26586.94,0.1
+2026-06,Brightwell Beauty,Beauty / DTC,3719,6801,122,153,185,27238.24,0.1
+2026-07,Brightwell Beauty,Beauty / DTC,4288,7624,116,160,214,31634.3,0.1
+2026-08,Brightwell Beauty,Beauty / DTC,4060,7283,114,151,203,29992.73,0.1
+2026-09,Brightwell Beauty,Beauty / DTC,4030,7372,116,164,201,29151.43,0.1
+2026-10,Brightwell Beauty,Beauty / DTC,4287,7918,133,180,214,30949.84,0.1
+2026-11,Brightwell Beauty,Beauty / DTC,5060,9280,122,197,253,35746.54,0.1
+2026-12,Brightwell Beauty,Beauty / DTC,4783,8538,141,178,239,35771.41,0.1
+2026-01,Northpeak Outdoor,Outdoor gear,1887,2615,312,177,0,22900.06,0.08
+2026-02,Northpeak Outdoor,Outdoor gear,2199,3046,302,211,0,25749.64,0.08
+2026-03,Northpeak Outdoor,Outdoor gear,1939,2622,295,181,0,23010.55,0.08
+2026-04,Northpeak Outdoor,Outdoor gear,2187,3023,312,206,0,25487.27,0.08
+2026-05,Northpeak Outdoor,Outdoor gear,2157,2960,304,188,0,24235.11,0.08
+2026-06,Northpeak Outdoor,Outdoor gear,2161,2983,310,201,0,25955.26,0.08
+2026-07,Northpeak Outdoor,Outdoor gear,2183,3047,303,195,0,24020.81,0.08
+2026-08,Northpeak Outdoor,Outdoor gear,1919,2580,294,178,0,21824.05,0.08
+2026-09,Northpeak Outdoor,Outdoor gear,2083,3030,304,198,0,23661.49,0.08
+2026-10,Northpeak Outdoor,Outdoor gear,2309,3140,335,221,0,25363.68,0.08
+2026-11,Northpeak Outdoor,Outdoor gear,2820,3976,330,224,0,33372.01,0.08
+2026-12,Northpeak Outdoor,Outdoor gear,2661,3751,341,270,0,31099.17,0.08
+2026-01,Luma Home,Home decor,1407,1839,424,109,0,21083.0,0.06
+2026-02,Luma Home,Home decor,1532,2079,395,101,0,21390.68,0.06
+2026-03,Luma Home,Home decor,1464,1825,433,100,0,19979.11,0.06
+2026-04,Luma Home,Home decor,1408,1848,437,114,0,22795.58,0.06
+2026-05,Luma Home,Home decor,1537,1939,375,109,0,21561.8,0.06
+2026-06,Luma Home,Home decor,1462,1866,417,111,0,21332.17,0.06
+2026-07,Luma Home,Home decor,1485,1871,384,99,0,21486.18,0.06
+2026-08,Luma Home,Home decor,1660,2166,440,111,0,22929.14,0.06
+2026-09,Luma Home,Home decor,1434,1824,464,93,0,21490.39,0.06
+2026-10,Luma Home,Home decor,1579,2110,470,109,0,22858.17,0.06
+2026-11,Luma Home,Home decor,1886,2485,451,119,0,25949.09,0.06
+2026-12,Luma Home,Home decor,1983,2700,465,137,0,29082.24,0.06
+2026-01,Fitcore Supplements,Supplements,5607,11852,93,122,560,34789.29,0.11
+2026-02,Fitcore Supplements,Supplements,5679,11991,89,101,567,36929.55,0.11
+2026-03,Fitcore Supplements,Supplements,5737,11983,93,128,573,33446.03,0.11
+2026-04,Fitcore Supplements,Supplements,4920,10531,93,98,492,29815.79,0.11
+2026-05,Fitcore Supplements,Supplements,5305,11611,95,111,530,29706.72,0.11
+2026-06,Fitcore Supplements,Supplements,5184,10611,89,96,518,31199.77,0.11
+2026-07,Fitcore Supplements,Supplements,5485,11060,95,105,548,33019.96,0.11
+2026-08,Fitcore Supplements,Supplements,5517,11773,101,108,551,32716.86,0.11
+2026-09,Fitcore Supplements,Supplements,5209,11018,95,95,520,31889.91,0.11
+2026-10,Fitcore Supplements,Supplements,5870,13258,114,109,587,35395.39,0.11
+2026-11,Fitcore Supplements,Supplements,6208,12806,106,136,620,36764.42,0.11
+2026-12,Fitcore Supplements,Supplements,6539,12847,103,119,653,39043.17,0.11
+2026-01,Urban Thread,Apparel,4357,6951,164,1076,0,32150.98,0.07
+2026-02,Urban Thread,Apparel,4244,6567,196,1464,0,27506.78,0.07
+2026-03,Urban Thread,Apparel,4498,7271,195,1160,0,30286.31,0.07
+2026-04,Urban Thread,Apparel,4814,7803,176,1333,0,30934.9,0.07
+2026-05,Urban Thread,Apparel,4534,7196,182,1213,0,31412.72,0.07
+2026-06,Urban Thread,Apparel,4879,7843,183,1371,0,33177.31,0.07
+2026-07,Urban Thread,Apparel,4400,7107,179,1438,0,31802.99,0.07
+2026-08,Urban Thread,Apparel,4710,7363,169,1444,0,32364.61,0.07
+2026-09,Urban Thread,Apparel,4805,7286,188,1394,0,31222.71,0.07
+2026-10,Urban Thread,Apparel,4977,8026,198,1360,0,33703.5,0.07
+2026-11,Urban Thread,Apparel,5929,9530,212,1319,0,39935.23,0.07
+2026-12,Urban Thread,Apparel,6084,9821,194,1464,0,41913.98,0.07
+2026-01,Petal & Co,Gift boxes,993,4263,62,29,844,8816.02,0.06
+2026-02,Petal & Co,Gift boxes,843,3755,63,26,716,8022.58,0.06
+2026-03,Petal & Co,Gift boxes,963,4391,65,29,818,8854.56,0.06
+2026-04,Petal & Co,Gift boxes,883,3981,57,28,750,7488.3,0.06
+2026-05,Petal & Co,Gift boxes,942,4215,63,29,800,8994.36,0.06
+2026-06,Petal & Co,Gift boxes,939,4026,59,25,798,8183.85,0.06
+2026-07,Petal & Co,Gift boxes,981,4499,57,27,833,8742.35,0.06
+2026-08,Petal & Co,Gift boxes,834,3677,60,27,708,7603.34,0.06
+2026-09,Petal & Co,Gift boxes,788,3578,60,24,669,7466.59,0.06
+2026-10,Petal & Co,Gift boxes,878,3881,67,23,746,8275.53,0.06
+2026-11,Petal & Co,Gift boxes,1204,5556,64,38,1023,11173.57,0.06
+2026-12,Petal & Co,Gift boxes,1194,5411,66,33,1014,10563.89,0.06
+2026-01,Kiddo Toys,Toys,1684,2555,272,92,0,15750.45,0.08
+2026-02,Kiddo Toys,Toys,1851,2715,249,112,0,17987.07,0.08
+2026-03,Kiddo Toys,Toys,1701,2653,271,108,0,16343.8,0.08
+2026-04,Kiddo Toys,Toys,1937,2888,233,131,0,17874.45,0.08
+2026-05,Kiddo Toys,Toys,1711,2667,239,92,0,15053.24,0.08
+2026-06,Kiddo Toys,Toys,1618,2459,266,99,0,14349.72,0.08
+2026-07,Kiddo Toys,Toys,1464,2200,253,91,0,14148.0,0.08
+2026-08,Kiddo Toys,Toys,1715,2631,262,107,0,15666.6,0.08
+2026-09,Kiddo Toys,Toys,1707,2576,270,99,0,16380.3,0.08
+2026-10,Kiddo Toys,Toys,1862,2783,297,93,0,16595.12,0.08
+2026-11,Kiddo Toys,Toys,2027,2828,276,128,0,18836.68,0.08
+2026-12,Kiddo Toys,Toys,2251,3487,304,134,0,22305.04,0.08
+2026-01,Volt Gadgets,Electronics,1206,1411,72,116,0,11864.2,0.09
+2026-02,Volt Gadgets,Electronics,1174,1443,81,114,0,12162.96,0.09
+2026-03,Volt Gadgets,Electronics,1125,1369,74,105,0,11901.09,0.09
+2026-04,Volt Gadgets,Electronics,1156,1365,70,120,0,11993.01,0.09
+2026-05,Volt Gadgets,Electronics,1186,1437,76,144,0,11931.33,0.09
+2026-06,Volt Gadgets,Electronics,1093,1354,73,130,0,11319.56,0.09
+2026-07,Volt Gadgets,Electronics,1190,1443,82,152,0,12171.69,0.09
+2026-08,Volt Gadgets,Electronics,1212,1501,71,136,0,12349.61,0.09
+2026-09,Volt Gadgets,Electronics,1241,1452,69,113,0,12092.44,0.09
+2026-10,Volt Gadgets,Electronics,1299,1545,90,155,0,12739.9,0.09
+2026-11,Volt Gadgets,Electronics,1603,1900,81,178,0,16755.55,0.09
+2026-12,Volt Gadgets,Electronics,1538,1905,77,169,0,17317.65,0.09
+2026-01,GreenLeaf Tea,Food & drink,2634,6593,70,27,526,17082.11,0.1
+2026-02,GreenLeaf Tea,Food & drink,2573,6031,71,23,514,17169.76,0.1
+2026-03,GreenLeaf Tea,Food & drink,2769,6719,68,28,553,17776.27,0.1
+2026-04,GreenLeaf Tea,Food & drink,2745,6226,68,23,549,16775.48,0.1
+2026-05,GreenLeaf Tea,Food & drink,2812,6930,67,24,562,16110.57,0.1
+2026-06,GreenLeaf Tea,Food & drink,2515,6474,71,24,503,16651.62,0.1
+2026-07,GreenLeaf Tea,Food & drink,2356,5604,70,23,471,15798.42,0.1
+2026-08,GreenLeaf Tea,Food & drink,2655,6500,67,28,531,18381.96,0.1
+2026-09,GreenLeaf Tea,Food & drink,2486,5808,74,24,497,17066.37,0.1
+2026-10,GreenLeaf Tea,Food & drink,2818,7058,77,28,563,19463.44,0.1
+2026-11,GreenLeaf Tea,Food & drink,3329,7764,75,34,665,20283.27,0.1
+2026-12,GreenLeaf Tea,Food & drink,3533,8342,81,28,706,22241.98,0.1
+2026-01,Summit Bikes Parts,Spare parts,359,385,384,17,0,5685.78,0.05
+2026-02,Summit Bikes Parts,Spare parts,396,438,360,20,0,6503.95,0.05
+2026-03,Summit Bikes Parts,Spare parts,409,457,385,23,0,6521.2,0.05
+2026-04,Summit Bikes Parts,Spare parts,392,421,360,17,0,6049.02,0.05
+2026-05,Summit Bikes Parts,Spare parts,398,442,380,18,0,6597.3,0.05
+2026-06,Summit Bikes Parts,Spare parts,417,457,367,21,0,6722.17,0.05
+2026-07,Summit Bikes Parts,Spare parts,365,401,384,16,0,5884.35,0.05
+2026-08,Summit Bikes Parts,Spare parts,365,418,403,17,0,5924.9,0.05
+2026-09,Summit Bikes Parts,Spare parts,347,368,374,15,0,5710.65,0.05
+2026-10,Summit Bikes Parts,Spare parts,498,528,400,25,0,8481.49,0.05
+2026-11,Summit Bikes Parts,Spare parts,485,537,456,21,0,7362.36,0.05
+2026-12,Summit Bikes Parts,Spare parts,510,552,434,25,0,7580.65,0.05
+2026-01,Glow Skincare,Beauty / DTC,3195,5965,90,151,958,21795.48,0.1
+2026-02,Glow Skincare,Beauty / DTC,3200,6219,86,138,960,22882.08,0.1
+2026-03,Glow Skincare,Beauty / DTC,2907,5562,78,150,872,19692.46,0.1
+2026-04,Glow Skincare,Beauty / DTC,2861,5552,86,136,858,21189.51,0.1
+2026-05,Glow Skincare,Beauty / DTC,3018,5740,86,143,905,21524.13,0.1
+2026-06,Glow Skincare,Beauty / DTC,3000,5630,90,137,900,18973.26,0.1
+2026-07,Glow Skincare,Beauty / DTC,3399,6952,83,143,1019,23497.51,0.1
+2026-08,Glow Skincare,Beauty / DTC,3049,5760,80,159,914,21790.78,0.1
+2026-09,Glow Skincare,Beauty / DTC,2865,5558,93,145,859,19784.4,0.1
+2026-10,Glow Skincare,Beauty / DTC,3422,6622,85,173,1026,23579.87,0.1
+2026-11,Glow Skincare,Beauty / DTC,4507,8519,101,205,1352,32290.1,0.1
+2026-12,Glow Skincare,Beauty / DTC,4135,7652,94,226,1240,28570.11,0.1
+2026-01,Stride Footwear,Footwear,2066,2478,200,482,0,18739.24,0.07
+2026-02,Stride Footwear,Footwear,2064,2357,215,474,0,16855.52,0.07
+2026-03,Stride Footwear,Footwear,2408,2913,202,517,0,22645.4,0.07
+2026-04,Stride Footwear,Footwear,2348,3019,214,580,0,21224.13,0.07
+2026-05,Stride Footwear,Footwear,2412,2949,223,554,0,21566.93,0.07
+2026-06,Stride Footwear,Footwear,2233,2743,225,516,0,19975.04,0.07
+2026-07,Stride Footwear,Footwear,2343,2791,219,461,0,20616.24,0.07
+2026-08,Stride Footwear,Footwear,2193,2448,199,487,0,19795.77,0.07
+2026-09,Stride Footwear,Footwear,2491,2967,199,595,0,23619.41,0.07
+2026-10,Stride Footwear,Footwear,2411,2814,237,568,0,22508.34,0.07
+2026-11,Stride Footwear,Footwear,3007,3684,219,720,0,27133.09,0.07
+2026-12,Stride Footwear,Footwear,2790,3191,238,650,0,24350.81,0.07
