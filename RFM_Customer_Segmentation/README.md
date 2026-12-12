@@ -6,14 +6,25 @@
 
 **Method:** every customer gets a 1 to 5 score for **Recency** (days since last purchase), **Frequency** (number of purchases) and **Monetary value** (total spend). The combined score places them in one of four segments: Champions, Loyal, At Risk and Lost.
 
-![Average days since last purchase by segment](images/recency_by_segment.jpg)
+![Average days since last purchase by segment](images/recency_by_segment.png)
 
 ## Findings
-- Champions last bought about **19 days** ago on average; Lost customers about **217 days** ago.
-- A small group of top-scoring (5-5-5) customers brings in a large share of revenue; the notebook exports them as a VIP list.
-- The recency vs frequency heatmap shows where most customers sit and which group a win-back campaign should target.
+After cleaning, 397,924 transactions from 4,339 customers were scored.
 
-![Recency vs frequency heatmap](images/recency_frequency_heatmap.jpg)
+| Segment | Customers | Share of revenue | Avg days since last purchase |
+|---|---|---|---|
+| Champions | 1,268 | 74.5% | 20 |
+| Loyal | 1,040 | 15.2% | 58 |
+| At Risk | 1,149 | 8.1% | 107 |
+| Lost | 882 | 2.2% | 219 |
+
+- **29% of customers (Champions) bring in 74.5% of revenue.**
+- **306 VIP customers (scored 5-5-5) alone bring in 40.1% of revenue**; the notebook exports them as a list for the sales team.
+- 1,149 At Risk customers last bought over three months ago on average: the clearest target for a win-back campaign.
+
+![Customer segments](images/segment_treemap.png)
+
+![Recency vs frequency heatmap](images/recency_frequency_heatmap.png)
 
 ## Recommended actions
 - **Champions:** reward and ask for referrals.
